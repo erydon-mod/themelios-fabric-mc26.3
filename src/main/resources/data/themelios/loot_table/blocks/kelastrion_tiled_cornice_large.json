@@ -1,0 +1,63 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "themelios:kelastrion_tiled_cornice_large",
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": 2,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "themelios:kelastrion_tiled_cornice_large",
+                "state": {
+                  "shape": "north_east"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 2,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "themelios:kelastrion_tiled_cornice_large",
+                "state": {
+                  "shape": "east_south"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 2,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "themelios:kelastrion_tiled_cornice_large",
+                "state": {
+                  "shape": "south_west"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 2,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "themelios:kelastrion_tiled_cornice_large",
+                "state": {
+                  "shape": "west_north"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
+    }
+  ]
+}

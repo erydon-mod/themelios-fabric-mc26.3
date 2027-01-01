@@ -1,0 +1,96 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "themelios:kylorion_aged_tiled_slice_horizontal",
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": 2,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "themelios:kylorion_aged_tiled_slice_horizontal",
+                "state": {
+                  "layers": "2"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 3,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "themelios:kylorion_aged_tiled_slice_horizontal",
+                "state": {
+                  "layers": "3"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 4,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "themelios:kylorion_aged_tiled_slice_horizontal",
+                "state": {
+                  "layers": "4"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 5,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "themelios:kylorion_aged_tiled_slice_horizontal",
+                "state": {
+                  "layers": "5"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 6,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "themelios:kylorion_aged_tiled_slice_horizontal",
+                "state": {
+                  "layers": "6"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 7,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "themelios:kylorion_aged_tiled_slice_horizontal",
+                "state": {
+                  "layers": "7"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 8,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "themelios:kylorion_aged_tiled_slice_horizontal",
+                "state": {
+                  "layers": "8"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
+    }
+  ]
+}
